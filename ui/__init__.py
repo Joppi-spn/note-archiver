@@ -1,0 +1,16 @@
+"""表现层公共配置：主题色与字体常量，供主窗口与设置弹窗共用"""
+
+# 用户偏好的中海绿主题色
+ACCENT_COLOR = "#3CB371"
+ACCENT_HOVER_COLOR = "#2E9E60"
+ACCENT_TEXT_COLOR = "#FFFFFF"
+
+# 状态提示色
+COLOR_OK = "#2E9E60"
+COLOR_APPEND = "#3CB371"
+COLOR_WARN = "#E08A2E"
+COLOR_ERROR = "#D9534F"
+COLOR_MUTED = "#8A8F8C"
+
+FONT_FAMILY = "Microsoft YaHei UI"
+FONT_SIZE = 13

@@ -1,0 +1,5 @@
+customtkinter>=5.2.2
+
+openai>=1.50.0
+
+pillow>=10.4.0

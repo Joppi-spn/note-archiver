@@ -1,0 +1,7 @@
+{
+  "vault_path": "D:\\Notes\\YourVault",
+  "assets_dir": "assets",
+  "api_key": "",
+  "base_url": "https://api.deepseek.com",
+  "model_name": "deepseek-flash"
+}
